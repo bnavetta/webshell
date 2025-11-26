@@ -1,0 +1,18 @@
+[
+  {
+    "file": "rust-toolchain.toml",
+    "line": 3,
+    "author": "bnavetta",
+    "created_at": "2025-11-26T11:04:42Z",
+    "comment": "This should include `rust-analyzer`",
+    "conversation": [
+      {
+        "author": "bnavetta",
+        "body": "This should include `rust-analyzer`"
+      }
+    ],
+    "html_url": "https://github.com/bnavetta/webshell/pull/3#discussion_r2564546840",
+    "suggestion_type": "refactor",
+    "status": "active"
+  }
+]

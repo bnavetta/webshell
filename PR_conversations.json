@@ -1,0 +1,131 @@
+{
+  "metadata": {
+    "pull_request": {
+      "number": 3,
+      "owner": "bnavetta",
+      "repo": "webshell",
+      "title": "Update to Rust 2024 edition",
+      "state": "closed",
+      "url": "https://github.com/bnavetta/webshell/pull/3",
+      "head_ref": "warp/WEB-1-resolve",
+      "head_sha": "df86b98b96fc910d32aae1f90a1be422e031e211",
+      "base_ref": "main"
+    },
+    "export": {
+      "exported_at": "2025-11-26T11:15:42Z",
+      "total_comments": 2,
+      "conversation_comments": 1,
+      "review_comments": 1,
+      "reviews": 1
+    }
+  },
+  "comments": {
+    "conversation": [
+      {
+        "author": "bnavetta",
+        "author_avatar": "https://avatars.githubusercontent.com/u/1683332?v=4",
+        "author_type": "User",
+        "body": "We should check that this is the latest Rust version",
+        "created_at": "2025-11-26T11:04:24Z",
+        "html_url": "https://github.com/bnavetta/webshell/pull/3#issuecomment-3580793390",
+        "id": 3580793390,
+        "reactions": {
+          "confused": 0,
+          "eyes": 0,
+          "heart": 0,
+          "hooray": 0,
+          "laugh": 0,
+          "minus_one": 0,
+          "plus_one": 0,
+          "rocket": 0,
+          "total": 0
+        },
+        "type": "conversation",
+        "updated_at": "2025-11-26T11:04:24Z"
+      }
+    ],
+    "reviews": [
+      {
+        "author": "bnavetta",
+        "author_avatar": "https://avatars.githubusercontent.com/u/1683332?v=4",
+        "author_type": "User",
+        "body": "This should include `rust-analyzer`",
+        "commit_id": "df86b98b96fc910d32aae1f90a1be422e031e211",
+        "created_at": "2025-11-26T11:04:42Z",
+        "diff_hunk": "@@ -0,0 +1,3 @@\n+[toolchain]\n+channel = \"1.91.0\"\n+components = [\"rustfmt\", \"clippy\"]",
+        "html_url": "https://github.com/bnavetta/webshell/pull/3#discussion_r2564546840",
+        "id": 2564546840,
+        "in_reply_to_id": null,
+        "line": 3,
+        "original_commit_id": "df86b98b96fc910d32aae1f90a1be422e031e211",
+        "original_line": 3,
+        "original_start_line": null,
+        "path": "rust-toolchain.toml",
+        "pull_request_review_id": 3510389421,
+        "reactions": {
+          "confused": 0,
+          "eyes": 0,
+          "heart": 0,
+          "hooray": 0,
+          "laugh": 0,
+          "minus_one": 0,
+          "plus_one": 0,
+          "rocket": 0,
+          "total": 0
+        },
+        "side": "RIGHT",
+        "start_line": null,
+        "start_side": null,
+        "type": "review",
+        "updated_at": "2025-11-26T11:04:42Z"
+      }
+    ],
+    "review_summaries": [
+      {
+        "author": "bnavetta",
+        "author_avatar": "https://avatars.githubusercontent.com/u/1683332?u=c24053e3a5b5aab22c41b7fdb636fedaac992ea1&v=4",
+        "author_type": "User",
+        "body": "",
+        "commit_id": "df86b98b96fc910d32aae1f90a1be422e031e211",
+        "html_url": "https://github.com/bnavetta/webshell/pull/3#pullrequestreview-3510389421",
+        "id": 3510389421,
+        "state": "COMMENTED",
+        "submitted_at": "2025-11-26T11:04:42Z",
+        "type": "review_summary"
+      }
+    ]
+  },
+  "threading": {
+    "reply_map": [],
+    "comment_threads": [
+      {
+        "root_comment_id": 2564546840,
+        "file": "rust-toolchain.toml",
+        "line": 3,
+        "replies": []
+      }
+    ]
+  },
+  "statistics": {
+    "comments_by_author": [
+      {
+        "author": "bnavetta",
+        "count": 2,
+        "types": {
+          "conversation": 1,
+          "review": 1
+        }
+      }
+    ],
+    "comments_by_file": [
+      {
+        "file": "rust-toolchain.toml",
+        "comment_count": 1,
+        "authors": [
+          "bnavetta"
+        ]
+      }
+    ],
+    "total_reactions": 0
+  }
+}
